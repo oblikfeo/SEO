@@ -120,6 +120,7 @@ LEAVES = {
         "avo-vpn",
         "pipster-vpn",
         "run-vpn",
+        "fly-vpn",
     ],
 }
 
@@ -199,6 +200,7 @@ LEAF_DESC = {
     "avo-vpn": "avoVPN: клиент без своего сервиса и личного кабинета.",
     "pipster-vpn": "Pipster VPN: реальное юрлицо и сайт, который не открывается.",
     "run-vpn": "RunVPN: честная политика конфиденциальности против карточки Google Play.",
+    "fly-vpn": "FlyVPN и VPN Unlimited: старые бренды с низким рейтингом.",
     "apk": "Безопасный APK для Android из официальных источников.",
     "gaming": "VPN для мобильных игр на Android.",
 }
@@ -344,6 +346,7 @@ LABELS = {
     "avo-vpn": "avoVPN",
     "pipster-vpn": "Pipster VPN",
     "run-vpn": "RunVPN",
+    "fly-vpn": "FlyVPN",
     # Блог
     "russian-vpn": "Русский VPN",
     "amnezia-setup": "Амнезия VPN: настройка",
