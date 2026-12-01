@@ -21,7 +21,7 @@ HUBS = {
         ("desktop", "ПК и ноутбуки", "Windows, macOS, Linux."),
         ("mobile", "Мобильные устройства", "Android, iOS, Huawei."),
         ("browsers", "Браузеры", "Chrome, Яндекс, Opera."),
-        ("tv", "Smart TV", "Android TV, Apple TV."),
+        ("tv", "Телевизоры", "VPN на Android TV, Apple TV и Smart TV."),
         ("hardware", "Сетевое оборудование", "VPN на роутере: Keenetic, TP-Link, ASUS, MikroTik."),
     ],
     "services": [
@@ -127,6 +127,7 @@ LEAVES = {
 # Описания карточек дочерних страниц в хабах (child_cards). Нет описания — «Открыть страницу.».
 # При добавлении или переименовании страницы — обновить и здесь (и в HUBS для блога/силосов).
 LEAF_DESC = {
+    "smart-tv": "Что делать, если приложение на телевизор не ставится.",
     "private-ip": "Адрес сервера, имя подключения и проверка IP.",
     "self-hosted-vpn": "Как сделать личный VPN на своём VPS.",
     "how-to-share": "Раздача по Wi-Fi и подписка для близких.",
@@ -223,7 +224,7 @@ LABELS = {
     "mobile": "Мобильные устройства",
     "desktop": "ПК и ноутбуки",
     "browsers": "Браузеры",
-    "tv": "Smart TV",
+    "tv": "Телевизоры",
     "hardware": "Сетевое оборудование",
     "social": "Социальные сети",
     "video": "Видеостриминг",
@@ -241,7 +242,7 @@ LABELS = {
     "windows": "Windows",
     "macos": "macOS",
     "linux": "Linux",
-    "smart-tv": "Smart TV",
+    "smart-tv": "Samsung, LG, Hisense",
     "android-tv": "Android TV",
     "apple-tv": "Apple TV",
     "router": "Роутеры",
