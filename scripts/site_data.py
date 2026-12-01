@@ -22,7 +22,7 @@ HUBS = {
         ("mobile", "Мобильные устройства", "Android, iOS, Huawei."),
         ("browsers", "Браузеры", "Chrome, Яндекс, Opera."),
         ("tv", "Smart TV", "Android TV, Apple TV."),
-        ("hardware", "Сетевое оборудование", "Роутеры Keenetic, ASUS."),
+        ("hardware", "Сетевое оборудование", "VPN на роутере: Keenetic, TP-Link, ASUS, MikroTik."),
     ],
     "services": [
         ("social", "Социальные сети", "Instagram, TikTok."),
@@ -127,6 +127,7 @@ LEAVES = {
 # Описания карточек дочерних страниц в хабах (child_cards). Нет описания — «Открыть страницу.».
 # При добавлении или переименовании страницы — обновить и здесь (и в HUBS для блога/силосов).
 LEAF_DESC = {
+    "how-to-share": "Раздача по Wi-Fi и подписка для близких.",
     "windows": "Скачать и настроить VPN на компьютер и ноутбук.",
     "macos": "VPN для Mac и MacBook: установка и настройка.",
     "streaming": "YouTube и видео на ПК без замедления.",
