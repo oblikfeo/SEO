@@ -2,6 +2,8 @@
   "title": "VPN Opera — Надежда VPN",
   "description": "VPN-решение для запроса «Opera». 8 часов бесплатного теста в Личном Кабинете.",
   "h1": "VPN: Opera",
+  "noindex": true,
+  "noindex_until_written": true,
   "sections": [
     {
       "type": "trial"

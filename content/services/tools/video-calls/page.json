@@ -2,6 +2,8 @@
   "title": "VPN Zoom / Teams — Надежда VPN",
   "description": "VPN-решение для запроса «Zoom / Teams». 8 часов бесплатного теста в Личном Кабинете.",
   "h1": "VPN: Zoom / Teams",
+  "noindex": true,
+  "noindex_until_written": true,
   "sections": [
     {
       "type": "trial"

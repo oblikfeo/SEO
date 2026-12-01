@@ -2,6 +2,8 @@
   "title": "VPN Apple TV — Надежда VPN",
   "description": "VPN-решение для запроса «Apple TV». 8 часов бесплатного теста в Личном Кабинете.",
   "h1": "VPN: Apple TV",
+  "noindex": true,
+  "noindex_until_written": true,
   "sections": [
     {
       "type": "trial"

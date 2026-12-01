@@ -2,6 +2,8 @@
   "title": "VPN Другие соцсети — Надежда VPN",
   "description": "VPN-решение для запроса «Другие соцсети». 8 часов бесплатного теста в Личном Кабинете.",
   "h1": "VPN: Другие соцсети",
+  "noindex": true,
+  "noindex_until_written": true,
   "sections": [
     {
       "type": "trial"
