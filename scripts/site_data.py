@@ -37,7 +37,7 @@ HUBS = {
     ],
     "tech": [
         ("protocols", "Протоколы", "VLESS, Reality, Shadowsocks."),
-        ("servers", "Серверы", "Приватный IP, self-hosted."),
+        ("servers", "Серверы", "Выбор страны, свой сервер и IP-адрес VPN."),
     ],
     "reviews": [
         ("lists", "Списки и сравнения", "Обзоры и тематические материалы."),
@@ -127,6 +127,8 @@ LEAVES = {
 # Описания карточек дочерних страниц в хабах (child_cards). Нет описания — «Открыть страницу.».
 # При добавлении или переименовании страницы — обновить и здесь (и в HUBS для блога/силосов).
 LEAF_DESC = {
+    "private-ip": "Адрес сервера, имя подключения и проверка IP.",
+    "self-hosted-vpn": "Как сделать личный VPN на своём VPS.",
     "how-to-share": "Раздача по Wi-Fi и подписка для близких.",
     "windows": "Скачать и настроить VPN на компьютер и ноутбук.",
     "macos": "VPN для Mac и MacBook: установка и настройка.",
@@ -269,8 +271,8 @@ LABELS = {
     "what-is-vpn": "Что такое VPN",
     "legality-russia": "Законность в РФ",
     "modern-protocols": "Современные протоколы",
-    "private-ip": "Приватный IP",
-    "self-hosted-vpn": "Self-hosted VPN",
+    "private-ip": "IP-адрес VPN",
+    "self-hosted-vpn": "Свой VPN-сервер",
     "best-vpn-2026": "Лучшие VPN 2026",
     "best-vpn-russia": "Лучшие VPN для России 2026",
     "free-vpn-risks": "Риски бесплатных VPN",
