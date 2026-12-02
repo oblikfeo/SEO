@@ -39,7 +39,7 @@
       "items": [
         {
           "title": "Устройства",
-          "desc": "Windows, macOS, Linux, Android, iOS, Smart TV, роутеры.",
+          "desc": "Windows, macOS, Linux, Android, iOS, телевизоры на Android.",
           "href": "/devices/",
           "tag": ""
         },
