@@ -131,6 +131,13 @@ LEAVES = {
 # Описания карточек дочерних страниц в хабах (child_cards). Нет описания — «Открыть страницу.».
 # При добавлении или переименовании страницы — обновить и здесь (и в HUBS для блога/силосов).
 LEAF_DESC = {
+    "split-tunneling": "Раздельный VPN: через туннель только нужные приложения и сайты.",
+    "ps-xbox": "Xbox и PlayStation: DNS, раздача VPN на консоль и регион.",
+    "spotify": "Spotify в России: VPN, зарубежный аккаунт и опция Билайна.",
+    "asus-tp-link": "VLESS на ASUS с прошивкой Merlin и TP-Link с OpenWrt.",
+    "other": "Twitter (X) и Facebook: как открыть в России.",
+    "twitch": "Twitch: заблокирован ли и что делать со сбоями.",
+    "android-tv": "VLESS на Android TV: клиент, передача ключа по QR, ошибки.",
     "opera": "Встроенный VPN Opera и GX, расширения, VPN-провайдер.",
     "firefox": "Встроенный VPN Firefox, VLESS через SOCKS5, расширения.",
     "chrome": "VLESS Reality в Chrome, расширения и Xray.",
@@ -266,7 +273,7 @@ LABELS = {
     "apple-tv": "Apple TV",
     "router": "VLESS на роутере",
     "keenetic": "Keenetic",
-    "asus-tp-link": "ASUS / TP-Link",
+    "asus-tp-link": "ASUS и TP-Link",
     "yandex": "Яндекс Браузер",
     "chrome": "Google Chrome",
     "opera": "Opera",
@@ -281,7 +288,7 @@ LABELS = {
     "discord": "Discord",
     "online-games": "VPN для игр и пинг",
     "steam": "Steam",
-    "ps-xbox": "PS / Xbox",
+    "ps-xbox": "Xbox и PlayStation",
     "telegram": "Telegram",
     "chatgpt-openai": "Нейросети: Gemini, Claude, ChatGPT",
     "vpn-not-working": "VPN не работает",
@@ -306,7 +313,7 @@ LABELS = {
     "download": "Скачивание и установка",
     # --- Новые разделы (sitemap 2026) ---
     "samsung": "Samsung (Galaxy)",
-    "other": "Другие соцсети",
+    "other": "Twitter и Facebook",
     "twitch": "Twitch",
     "spotify": "Spotify",
     "brawl-stars": "Brawl Stars",
@@ -329,7 +336,7 @@ LABELS = {
     "shadowsocks": "Shadowsocks",
     "hysteria": "Hysteria 2",
     "security": "DNS и обход блокировок",
-    "split-tunneling": "Split Tunneling",
+    "split-tunneling": "Раздельный VPN",
     # Хаб и обзоры приложений (reviews/apps)
     "apps": "Обзоры приложений",
     "happ-vpn": "Happ VPN",
