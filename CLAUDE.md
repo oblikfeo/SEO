@@ -22,6 +22,7 @@
 | Вёрстка: шапка, подвал, блоки, HTML страницы | `scripts/build_pages.py` (`page_shell`, `header_html`, `footer_html`, `render_*`) |
 | Стили | `assets/css/` |
 | Картинки | `assets/img/` → на сайте `/assets/img/имя.png` |
+| Видео | `assets/video/` → на сайте `/assets/video/имя.mp4` (сжимать до ~2 МБ, 720×1280) |
 | Настройки: ссылки, Метрика, UTM | `site_config.json` |
 | Автосборка на сервере | `deploy/` |
 
@@ -62,6 +63,7 @@
 | `cards` | `items: [{title, desc, href, tag}]`, `columns` | карточки со ссылками; `columns: 3` — сетка в три колонки |
 | `child_cards` | — | карточки дочерних страниц, строятся из дерева URL сами (разделы и хабы) |
 | `related` | `title`, `items: [{label, href}]` | блок ссылок |
+| `video` | `src`, `poster`, `name`, `description`, `caption`, `upload_date`, `duration` | вертикальный ролик из `assets/video/` с разметкой VideoObject; `src` и `poster` — пути от корня сайта без слеша (`assets/video/имя.mp4`) |
 
 Блок навигации по разделу внизу страницы, хлебные крошки и шапка добавляются сами.
 

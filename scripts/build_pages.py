@@ -158,6 +158,9 @@ def _normalize_section_dict(item) -> tuple | None:
         return ("howto", items) if items else None
     if t == "trial":
         return ("trial", _coerce(item.get("variant")))
+    if t == "video":
+        src = _coerce(item.get("src"))
+        return ("video", item) if src else None
     if t == "faq":
         pairs = []
         for it in item.get("items") or []:
@@ -635,6 +638,33 @@ def child_cards(page: dict) -> list[tuple[str, str, str, str]]:
     return []
 
 
+def render_video(cfg: dict, depth: int, item: dict) -> tuple[str, dict]:
+    """Вертикальный ролик из assets/video/ + разметка VideoObject."""
+    src = _coerce(item.get("src"))
+    poster = _coerce(item.get("poster"))
+    name = _coerce(item.get("name"))
+    desc = _coerce(item.get("description"))
+    caption = _coerce(item.get("caption"))
+    pre = rel_prefix(depth)
+    poster_attr = f' poster="{pre}{html.escape(poster)}"' if poster else ""
+    block = (
+        '<figure class="lp-video">'
+        f'<video controls playsinline preload="none"{poster_attr} aria-label="{html.escape(name)}">'
+        f'<source src="{pre}{html.escape(src)}" type="video/mp4"></video>'
+        + (f"<figcaption>{caption}</figcaption>" if caption else "")
+        + "</figure>"
+    )
+    site = public_site_url(cfg)
+    ld = {"@context": "https://schema.org", "@type": "VideoObject", "name": name,
+          "description": desc, "contentUrl": f"{site}/{src}",
+          "uploadDate": _coerce(item.get("upload_date"))}
+    if poster:
+        ld["thumbnailUrl"] = f"{site}/{poster}"
+    if item.get("duration"):
+        ld["duration"] = _coerce(item.get("duration"))
+    return block, ld
+
+
 def render_sections(
     sections: list[tuple],
     cfg: dict,
@@ -664,6 +694,10 @@ def render_sections(
             extras.append(ld)
         elif kind == "trial":
             out.append(render_trial(cfg, slug, sec[1] if len(sec) > 1 else ""))
+        elif kind == "video":
+            block, ld = render_video(cfg, depth, sec[1])
+            out.append(block)
+            extras.append(ld)
         elif kind == "faq":
             block, ld = render_faq(sec[1])
             out.append(block)
@@ -910,6 +944,9 @@ def main() -> None:
     images = ASSETS_ROOT / "img"
     if images.exists():
         shutil.copytree(images, PUBLIC / "assets" / "img")
+    videos = ASSETS_ROOT / "video"
+    if videos.exists():
+        shutil.copytree(videos, PUBLIC / "assets" / "video")
 
     write_robots(cfg)
     write_sitemap(cfg, pages)

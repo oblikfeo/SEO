@@ -659,3 +659,22 @@
   line-height: 1.4;
   opacity: 0.75;
 }
+
+/* Вертикальный ролик (блок "video") */
+.lp-f1 .lp-video {
+    margin: 24px auto;
+    max-width: 340px;
+}
+.lp-f1 .lp-video video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    border-radius: 16px;
+    background: #000;
+}
+.lp-f1 .lp-video figcaption {
+    margin-top: 8px;
+    font-size: 14px;
+    text-align: center;
+    opacity: .75;
+}
