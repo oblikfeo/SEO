@@ -915,6 +915,44 @@ def write_sitemap(cfg: dict, pages: list[dict]) -> None:
     (PUBLIC / "sitemap.xml").write_text(xml, encoding="utf-8")
 
 
+LLMS_SECTIONS = [
+    ("devices", "Устройства"),
+    ("services", "Сервисы"),
+    ("tech", "Технологии и протоколы"),
+    ("reviews", "Рейтинги и обзоры VPN"),
+    ("kb", "База знаний"),
+    ("blog", "Блог"),
+]
+
+
+def write_llms(cfg: dict, pages: list[dict]) -> None:
+    """llms.txt (llmstxt.org): индекс индексируемых страниц для AI-агентов — заголовок и description каждой страницы."""
+    base = public_site_url(cfg)
+
+    def indexable(page: dict) -> bool:
+        return (page["path"] if page["path"].endswith("/") else page["path"] + "/") not in NOINDEX
+
+    def line(page: dict) -> str:
+        data = json.loads(content_path(page["path"]).read_text(encoding="utf-8"))
+        title = data.get("h1") or data.get("title") or page["path"]
+        desc = (data.get("description") or "").strip()
+        return f"- [{title}]({base}{page['path']})" + (f": {desc}" if desc else "")
+
+    home = json.loads(content_path("/").read_text(encoding="utf-8"))
+    out = ["# Надежда VPN", "", "> " + home.get("description", "").strip(), ""]
+    seen = {"/"}
+    for key, name in LLMS_SECTIONS:
+        group = [pg for pg in pages if pg["path"].strip("/").split("/")[0] == key and indexable(pg)]
+        if not group:
+            continue
+        out += [f"## {name}", ""] + [line(pg) for pg in group] + [""]
+        seen.update(pg["path"] for pg in group)
+    rest = [pg for pg in pages if pg["path"] not in seen and indexable(pg)]
+    if rest:
+        out += ["## Другие страницы", ""] + [line(pg) for pg in rest] + [""]
+    (PUBLIC / "llms.txt").write_text("\n".join(out), encoding="utf-8")
+
+
 def reset_public_dir() -> None:
     """Очистить каталог сборки, не удаляя его самого."""
     PUBLIC.mkdir(parents=True, exist_ok=True)
@@ -950,6 +988,7 @@ def main() -> None:
 
     write_robots(cfg)
     write_sitemap(cfg, pages)
+    write_llms(cfg, pages)
 
     for page in pages:
         path = page["path"]
