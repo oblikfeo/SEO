@@ -1,5 +1,5 @@
 [Unit]
-Description=nadezhda.info: проверка git раз в минуту
+Description=nadezhda.click: проверка git раз в минуту
 
 [Timer]
 OnCalendar=*:*:00

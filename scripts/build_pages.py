@@ -244,7 +244,7 @@ def external_url(cfg: dict, path_key: str) -> str:
 
 
 def public_site_url(cfg: dict) -> str:
-    return cfg.get("site_url", "https://nadezhda.info").rstrip("/")
+    return cfg.get("site_url", "https://nadezhda.click").rstrip("/")
 
 
 def rel_prefix(depth: int) -> str:

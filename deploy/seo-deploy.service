@@ -1,5 +1,5 @@
 [Unit]
-Description=nadezhda.info: автосборка из git
+Description=nadezhda.click: автосборка из git
 After=network-online.target
 
 [Service]
